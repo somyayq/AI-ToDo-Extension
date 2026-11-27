@@ -8,7 +8,7 @@ from ai_engine import organize_tasks
 app = Flask(__name__)
 
 
-@app.route("/")
+@app.route("/tasks")
 def home():
     return jsonify({"status": "Backend is running"})
 
