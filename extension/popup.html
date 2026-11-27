@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AI To-Do</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+    <h2>AI To-Do</h2>
+    <button id="refresh" title="Refresh tasks">Refresh</button>
+    </header>
+
+    <p class="subtitle">📝 AI organized tasks</p>
+
+    <div class="progress-info">
+        <span>Task progress</span>
+        <span id="progress-text">0/0</span>
+    </div>
+
+    <div class="progress-container">
+        <div id="progress-bar"></div>
+    </div>
+
+    <div class="filters">
+        <button data-filter="all" class="acitve">All</button>
+        <button data-filter="pending">Pending</button>
+        <button data-filter="completed">Completed</button>
+    </div>
+
+    <p id="status"></p>
+
+    <ul id="task-list"></ul>
+    <footer>Powered by <span id="ai-model">Loading...</span></footer>
+
+<script src="popup.js"></script>
+</body>
+</html>

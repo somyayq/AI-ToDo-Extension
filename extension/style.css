@@ -1,0 +1,182 @@
+*{
+    box-sizing:border-box;
+}
+
+body{
+    width: 380px;
+    padding: 18px;
+    margin: 0 auto;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background: #111111;
+    color:#ffffff;
+}
+
+header{
+    display: flex;
+    align-items:center;
+    justify-content: space-between;
+}
+
+h2{
+    margin:0;
+    font-size:22px;
+}
+
+button{
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+
+#refresh{
+    background: #222222;
+    border-radius: 8px;
+    font-size:22px;
+    width:36px;
+    height:36px;
+}
+
+#refresh:disabled{
+    opacity: 0.5;
+    cursor:wait;
+}
+
+.subtitle{
+    color:#38bdf8;
+    font-size:15px;
+    margin-bottom: 22px;
+}
+
+.progress-info{
+    display:flex;
+    justify-content: space-between;
+    color:#aaaaaa;
+    font-size:12px;
+    margin-bottom:8px;
+}
+
+.progress-container{
+    height:4px;
+    background: #292929;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#progress-bar{
+    width:0%;
+    height:100%;
+    background: #22c55e;
+    transition: width 0.3s ease;
+}
+
+.filters{
+    display: flex;
+    gap: 5px;
+    padding: 4px;
+    margin-top: 18px;
+    background: #1c1c1c;
+    border-radius: 8px;
+}
+
+.filters button{
+    flex: 1;
+    padding: 8px;
+    background: transparent;
+    color: #aaaaaa;
+    border-radius: 6px;
+}
+
+.filters button.active{
+    background: #333333;
+    color: white;
+}
+
+
+ul{
+    list-style:none;
+    padding: 0;
+}
+
+.task{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 8px;
+    margin-bottom: 14px;
+    border-left: 4px solid #888888;
+    border-radius: 4px;
+}
+
+.task:hover{
+    background: #1c1c1c;
+}
+
+.task.high{
+    border-color:#ef4444;
+}
+
+.task.medium{
+    border-color:#eab308;
+}
+
+.task.low{
+    border-color:#22c55e;
+}
+
+.high .priority{
+    color: #eab308;
+}
+
+.low .priority{
+    color: #22c55e;
+}
+
+.task-details{
+    flex: 1;
+    min-width: 0;
+}
+
+.task-name{
+    color: #aaaaaa;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.priority{
+    font-size:12px;
+}
+
+input[type="checkbox"]{
+    width: 17px;
+    height: 17px;
+    accent-color: #22c55e;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.task.completed{
+    opacity: 0.5;
+    border-color:#666666;
+}
+
+.completed .task-name{
+    text-decoration: line-through;
+}
+
+.completed .priority{
+    color: #aaaaaa;
+}
+
+#status{
+    color: #aaaaaa;
+    font-size: 12px;
+    text-align: center;
+}
+
+footer{
+    border-top: 1px solid #333333;
+    padding-top: 14px;
+    text-aling: center;
+    color: #777777;
+    font-size: 11px;
+}
