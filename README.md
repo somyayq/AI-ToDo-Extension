@@ -33,7 +33,7 @@ BACKEND_URL=your_backend_url
 BACKEND_TOKEN=your_backend_token
 ```
 
-### Just add ` https://ai-todo-extension.onrender.com ` in BACKEND_URL and use ` python -c "import secrets; print(secrets.token_hex(32))" ` and enter that in BACKEND_TOKEN
+### Just add ` https://ai-todo-extension.onrender.com/ ` in BACKEND_URL and use ` python -c "import secrets; print(secrets.token_hex(32))" ` and enter that in BACKEND_TOKEN
 
 Contact the project owner to obtain authorized backend access.
 
