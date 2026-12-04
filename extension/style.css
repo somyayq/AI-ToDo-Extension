@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
 *{
     box-sizing:border-box;
 }
@@ -6,7 +8,7 @@ body{
     width: 380px;
     padding: 18px;
     margin: 0 auto;
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-family: "Montserrat", sans-serif;
     background: #111111;
     color:#ffffff;
 }
@@ -19,25 +21,28 @@ header{
 
 h2{
     margin:0;
-    font-size:22px;
+    font-size:24px;
 }
 
 button{
-    color:white;
+    color:whitesmoke;
     border:none;
     cursor:pointer;
+    font-family: "Montserrat", sans-serif;
+    justify-content: center;
+    align-items: center;
 }
 
 #refresh{
     background: #222222;
-    border-radius: 8px;
+    border-radius: 20px;
     font-size:22px;
-    width:36px;
+    width: 100px;
     height:36px;
 }
 
 #refresh:disabled{
-    opacity: 0.5;
+    opacity: 0.8;
     cursor:wait;
 }
 
@@ -45,6 +50,7 @@ button{
     color:#38bdf8;
     font-size:15px;
     margin-bottom: 22px;
+    font-family: "Montserrat", sans-serif;
 }
 
 .progress-info{
@@ -53,6 +59,7 @@ button{
     color:#aaaaaa;
     font-size:12px;
     margin-bottom:8px;
+    font-family:Broadway;
 }
 
 .progress-container{
@@ -84,6 +91,7 @@ button{
     background: transparent;
     color: #aaaaaa;
     border-radius: 6px;
+    font-family: "Montserrat", sans-serif;
 }
 
 .filters button.active{

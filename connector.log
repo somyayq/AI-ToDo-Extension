@@ -26,3 +26,106 @@ Press CTRL+C to quit
 127.0.0.1 - - [28/Nov/2026 12:28:32] "GET /favicon.ico HTTP/1.1" 404 -
 127.0.0.1 - - [28/Nov/2026 12:28:57] "GET /tasks HTTP/1.1" 200 -
 127.0.0.1 - - [28/Nov/2026 12:29:45] "GET /tasks HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 12:37:32] "GET /tasks HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 13:54:23] "GET /tasks HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 14:07:22] "GET / HTTP/1.1" 404 -
+127.0.0.1 - - [28/Nov/2026 17:25:28] "GET /tasks HTTP/1.1" 200 -
+ * Serving Flask app 'local_connector'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+Press CTRL+C to quit
+ * Serving Flask app 'local_connector'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+Press CTRL+C to quit
+127.0.0.1 - - [29/Nov/2026 13:41:23] "GET /tasks HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 13:41:36] "GET / HTTP/1.1" 404 -
+127.0.0.1 - - [29/Nov/2026 13:41:36] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [29/Nov/2026 13:42:09] "GET /organize HTTP/1.1" 404 -
+127.0.0.1 - - [29/Nov/2026 13:42:09] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [29/Nov/2026 13:42:29] "GET / HTTP/1.1" 404 -
+127.0.0.1 - - [29/Nov/2026 13:42:38] "GET /tasks HTTP/1.1" 200 -
+127.0.0.1 - - [29/Nov/2026 13:43:12] "GET /tasks HTTP/1.1" 200 -
+^C * Serving Flask app 'local_connector'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+Press CTRL+C to quit
+ * Serving Flask app 'local_connector'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+Press CTRL+C to quit
+^C * Serving Flask app 'local_connector'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+Press CTRL+C to quit
+ * Serving Flask app 'local_connector'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+Press CTRL+C to quit
+^C * Serving Flask app 'local_connector'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+Press CTRL+C to quit
+ * Serving Flask app 'local_connector'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+Press CTRL+C to quit
+^C * Serving Flask app 'local_connector'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+Press CTRL+C to quit
+^C * Serving Flask app 'local_connector'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+Press CTRL+C to quit
+ * Serving Flask app 'local_connector'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+Press CTRL+C to quit
+ * Serving Flask app 'local_connector'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+Press CTRL+C to quit
+ * Serving Flask app 'local_connector'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+Press CTRL+C to quit
+^C * Serving Flask app 'local_connector'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+Press CTRL+C to quit
+^C * Serving Flask app 'local_connector'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+Press CTRL+C to quit
+ * Serving Flask app 'local_connector'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+Press CTRL+C to quit
+^C * Serving Flask app 'local_connector'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+Press CTRL+C to quit
+127.0.0.1 - - [04/Dec/2026 12:04:26] "GET /tasks HTTP/1.1" 200 -
+ * Serving Flask app 'local_connector'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on http://127.0.0.1:5000
+Press CTRL+C to quit
